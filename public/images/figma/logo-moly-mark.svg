@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="logo/moly-mark">
+<path id="Vector" d="M3.4 27.9286L8.075 7.71071C8.925 4.43214 12.325 4.10429 13.6 7.16429L17 16.4536L20.4 7.16429C21.675 4.10429 25.075 4.43214 25.925 7.71071L30.6 27.9286" stroke-width="4.68" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_198)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_198" x1="1.34931e-06" y1="0.607142" x2="39.6373" y2="23.7289" gradientUnits="userSpaceOnUse">
+<stop stop-color="#38BDF8"/>
+<stop offset="0.55" stop-color="#0EA5E9"/>
+<stop offset="1" stop-color="#FF7900"/>
+</linearGradient>
+</defs>
+</svg>

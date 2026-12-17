@@ -1,0 +1,35 @@
+export const SITE_CONFIG = {
+  name: "MolyStudy",
+  tagline: "MolyStudy — Chinh phục CSCA, Mở lối du học Trung Quốc",
+  shortTagline: "LUYỆN THI CSCA BÀI BẢN",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://molystudy.vn",
+  locale: "vi_VN",
+  language: "vi",
+  hotlineDisplay: "0812 352 005",
+  hotlineHref: "tel:0812352005",
+  zaloUrl: "https://zalo.me/0812352005",
+  facebookUrl: "https://facebook.com",
+  tiktokUrl: "https://tiktok.com",
+  ecosystem: {
+    molycsca: "https://molycsca.com",
+    molycourse: "https://molycourse.online",
+  },
+  defaultTitle:
+    "MolyStudy — Luyện thi CSCA bài bản, Chinh phục du học Trung Quốc",
+  defaultDescription:
+    "Hệ sinh thái luyện thi CSCA cùng giáo viên và mentor: Toán, Vật lý, Hóa học, Tiếng Trung CSCA, khóa học video MolyCourse và nền tảng thi thử trực tuyến MolyCSCA.",
+  keywords: [
+    "MolyStudy",
+    "luyện thi CSCA",
+    "kỳ thi CSCA",
+    "du học Trung Quốc",
+    "Toán CSCA",
+    "Vật lý CSCA",
+    "Hóa học CSCA",
+    "Tiếng Trung CSCA",
+    "MolyCSCA",
+    "MolyCourse",
+    "học cùng mentor CSCA",
+    "sổ tay Moly",
+  ],
+} as const;
